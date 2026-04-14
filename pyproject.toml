@@ -18,7 +18,7 @@ pandas = "^2.0.0"
 jupyter = "^1.0.0"
 
 autopep8 = "^1.5.7"
-mypy = "^1.0"
+mypy = "^1.4"
 wemake-python-styleguide = "^0.16.0"
 
 cyberbrain = "^0.2.0"
